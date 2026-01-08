@@ -35,9 +35,10 @@
 
             <div class="form-group">
                 <label>Current Image</label><br />
-                <img src="~/uploads/products/@Model.ImageUrl" width="80" height="80" />
+                <img src="~/assets/images/cake/product/@Model.ImageUrl" width="80" height="80" alt="Current product image" />
                 <input type="hidden" asp-for="ImageUrl" />
             </div>
+
 
             <div class="form-group">
                 <label>Change Image</label>
@@ -46,10 +47,13 @@
             </div>
 
             <div class="form-group">
-                <label for="ShopIds">Shops</label>
-                <select asp-for="ShopIds" asp-items="ViewBag.Shops" class="form-select" multiple></select>
+                <label>Shops</label>
+                <select asp-for="ShopIds"
+                        asp-items="ViewBag.Shops" class="form-select" multiple>
+                </select>
                 <span asp-validation-for="ShopIds" class="text-danger"></span>
             </div>
+
             <button type="submit" class="btn btn-primary">Submit</button>
             <a asp-action="Index" class="btn btn-secondary">Cancel</a>
         </form>

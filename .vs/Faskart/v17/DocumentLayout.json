@@ -3,24 +3,28 @@
   "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|solutionrelative:areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|solutionrelative:areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|solutionrelative:areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|solutionrelative:areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|solutionrelative:areas\\admin\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|solutionrelative:areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|solutionrelative:areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\viewmodels\\productviewmodel\\createproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|solutionrelative:viewmodels\\productviewmodel\\createproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|solutionrelative:areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{20C15DCA-FA03-48DC-97C4-D7D33795DA2E}|Faskart.csproj|c:\\users\\user\\desktop\\stepdz\\faskart\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -46,24 +50,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 347,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 4,
+              "Title": "CreateProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\ViewModels\\ProductViewModel\\CreateProductVM.cs",
+              "RelativeDocumentMoniker": "ViewModels\\ProductViewModel\\CreateProductVM.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\ViewModels\\ProductViewModel\\CreateProductVM.cs",
+              "RelativeToolTip": "ViewModels\\ProductViewModel\\CreateProductVM.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAAqwBIAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:50:16.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "Update.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Views\\Product\\Update.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Update.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Views\\Product\\Update.cshtml",
               "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Update.cshtml",
-              "ViewState": "AQIAACcAAAAAAAAAAAAAADIAAAAcAAAA",
+              "ViewState": "AQIAABkAAAAAAAAAAAAYwCUAAABfAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-07T21:42:17.995Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -71,51 +88,50 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AQIAABMAAAAAAAAAAAAqwCQAAAATAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-07T21:29:44.124Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-07T21:29:44.124Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Views\\Product\\Create.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Create.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Views\\Product\\Create.cshtml",
               "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Create.cshtml",
-              "ViewState": "AQIAACQAAAAAAAAAAAAAACQAAAAeAAAA",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAYwDEAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-07T21:26:42.888Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Views\\Product\\Index.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Product\\Index.cshtml",
               "ToolTip": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Views\\Product\\Index.cshtml",
               "RelativeToolTip": "Areas\\Admin\\Views\\Product\\Index.cshtml",
-              "ViewState": "AQIAABIAAAAAAAAAAAAAACcAAAAcAAAA",
+              "ViewState": "AQIAABcAAAAAAAAAAAAYwB0AAABtAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-07T21:26:10.131Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "ProductController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Controllers\\ProductController.cs",
               "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\ProductController.cs",
               "ToolTip": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Controllers\\ProductController.cs",
               "RelativeToolTip": "Areas\\Admin\\Controllers\\ProductController.cs",
-              "ViewState": "AQIAAOcAAAAAAAAAAAAAAPEAAAACAAAA",
+              "ViewState": "AQIAAO0AAAAAAAAAAAAQwPgAAAAJAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-07T21:18:26.944Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
               "RelativeDocumentMoniker": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
@@ -123,12 +139,11 @@
               "RelativeToolTip": "Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
               "ViewState": "AQIAAOoCAAAAAAAAAAAcwAYDAAAGAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-07T18:40:08.089Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-07T18:40:08.089Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "DashboardController.cs",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Areas\\Admin\\Controllers\\DashboardController.cs",
               "RelativeDocumentMoniker": "Areas\\Admin\\Controllers\\DashboardController.cs",
@@ -141,20 +156,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Faskart",
+              "DocumentIndex": 7,
+              "Title": "Faskart.csproj",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Faskart.csproj",
               "RelativeDocumentMoniker": "Faskart.csproj",
               "ToolTip": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Faskart.csproj",
               "RelativeToolTip": "Faskart.csproj",
               "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAaAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-01-07T18:30:18.083Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-07T18:30:18.083Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
@@ -162,8 +176,7 @@
               "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
               "ViewState": "AQIAADcAAAAAAAAAAIBJwEsAAAA5AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-01-07T10:20:55.228Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-07T10:20:55.228Z"
             }
           ]
         }

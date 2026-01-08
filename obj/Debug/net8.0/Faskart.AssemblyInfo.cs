@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Faskart")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f2c87856bc18d0d5fabae17198f01d78793e7c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Faskart")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Faskart")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

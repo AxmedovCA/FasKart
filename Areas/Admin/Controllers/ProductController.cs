@@ -3,6 +3,7 @@ using Faskart.Helpers;
 using Faskart.Models;
 using Faskart.ViewModels.ProductViewModel;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Rendering;
 using Microsoft.EntityFrameworkCore;
 
 namespace Faskart.Areas.Admin.Controllers
@@ -238,9 +239,13 @@ namespace Faskart.Areas.Admin.Controllers
 
         private void SendShopsToViewBag()
         {
-
-            var shops = _context.Shops.ToList();
-            ViewBag.Shops = shops;
+            ViewBag.Shops = _context.Shops
+                   .Select(s => new SelectListItem
+                   {
+                       Value = s.Id.ToString(),
+                       Text = s.Name
+                   })
+                   .ToList();
         }
     }
 }

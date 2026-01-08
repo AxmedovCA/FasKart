@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "b3PMMuzckNrUzISRle8/C3aN6b2XK0d/gBIO1O0Njd4=",
+  "Hash": "TshpvLi24u6TLYqTwW3aYt+7yEy4DU5QyjBj9e0jIzk=",
   "Source": "Faskart",
   "BasePath": "_content/Faskart",
   "Mode": "Default",
@@ -17839,25 +17839,6 @@
       "OriginalItemSpec": "wwwroot\\assets\\images\\cake\\product\\4.png"
     },
     {
-      "Identity": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\wwwroot\\assets\\images\\cake\\product\\4e9087c6-c303-4026-8780-b59f385a197esalaaammmm.jpg",
-      "SourceId": "Faskart",
-      "SourceType": "Discovered",
-      "ContentRoot": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\wwwroot\\",
-      "BasePath": "_content/Faskart",
-      "RelativePath": "assets/images/cake/product/4e9087c6-c303-4026-8780-b59f385a197esalaaammmm.jpg",
-      "AssetKind": "All",
-      "AssetMode": "All",
-      "AssetRole": "Primary",
-      "AssetMergeBehavior": "PreferTarget",
-      "AssetMergeSource": "",
-      "RelatedAsset": "",
-      "AssetTraitName": "",
-      "AssetTraitValue": "",
-      "CopyToOutputDirectory": "Never",
-      "CopyToPublishDirectory": "PreserveNewest",
-      "OriginalItemSpec": "wwwroot\\assets\\images\\cake\\product\\4e9087c6-c303-4026-8780-b59f385a197esalaaammmm.jpg"
-    },
-    {
       "Identity": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\wwwroot\\assets\\images\\cake\\product\\5.png",
       "SourceId": "Faskart",
       "SourceType": "Discovered",
@@ -17951,6 +17932,25 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\assets\\images\\cake\\product\\9.png"
+    },
+    {
+      "Identity": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\wwwroot\\assets\\images\\cake\\product\\c6d30f64-5466-4623-8af3-6b0a9764c208salammmm2.jpg",
+      "SourceId": "Faskart",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\wwwroot\\",
+      "BasePath": "_content/Faskart",
+      "RelativePath": "assets/images/cake/product/c6d30f64-5466-4623-8af3-6b0a9764c208salammmm2.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\assets\\images\\cake\\product\\c6d30f64-5466-4623-8af3-6b0a9764c208salammmm2.jpg"
     },
     {
       "Identity": "C:\\Users\\user\\Desktop\\StepDZ\\Faskart\\wwwroot\\assets\\images\\cookie-bar.png",
