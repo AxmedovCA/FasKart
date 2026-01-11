@@ -42,7 +42,7 @@
                 <select asp-for="ShopIds" class="form-select" multiple>
                     @foreach (var shop in ViewBag.Shops)
                     {
-                        <option value="@shop.Id">@shop.Name</option>
+                        <option value="@shop.Value">@shop.Text</option>
                     }
                 </select>
                 <span asp-validation-for="ShopIds" class="text-danger"></span>

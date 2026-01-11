@@ -13,5 +13,7 @@
         public string ImageUrl { get; set; }
 
         public ICollection<ProductShop> ProductShops { get; set; }
+
+        public ICollection<BasketItem> BasketItems { get; set; } = [];
     }
 }
